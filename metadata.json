@@ -1,0 +1,5 @@
+{
+  "name": "MermaidGenius",
+  "description": "A powerful Mermaid diagram editor with real-time preview, theme customization, and AI-powered syntax correction using Gemini.",
+  "requestFramePermissions": []
+}
